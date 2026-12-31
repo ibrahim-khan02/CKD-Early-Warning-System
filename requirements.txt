@@ -1,0 +1,33 @@
+# Pytorch 
+torch 
+torchvision
+torchaudio # audio processing for safer side ie for tabular / image ckd proj 
+
+# Fastapi 
+fastapi
+uvicorn[standard] # req to run and host the fastapi appl
+pydantic # data validation and schema preocessing
+python-multipart # required by fastapi to parse data and upload file 
+
+#  Data pre-processing
+pandas 
+numpy
+
+# Mlops -> experi track , Data versioning
+
+dvc 
+mlflow==2.2.2
+
+# Visualization & Exploration 
+
+# Configuration , Utilities & Seriialization
+python-box==6.0.2
+pyYAML
+types-PyYAML
+ensure==1.0.2
+tqdm
+joblib
+gdown
+
+# local package installation 
+-e .
