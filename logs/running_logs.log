@@ -1,0 +1,529 @@
+[2026-12-31 14:38:33,498: INFO: main: Welcome to our custom log]
+[2026-12-31 22:16:14,411: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2026-12-31 22:16:14,415: INFO: common: yaml file: params.yaml loaded successfully]
+[2026-12-31 22:28:41,552: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2026-12-31 22:28:41,561: INFO: common: yaml file: params.yaml loaded successfully]
+[2026-12-31 22:28:50,458: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2026-12-31 22:28:50,461: INFO: common: yaml file: params.yaml loaded successfully]
+[2026-12-31 22:48:10,488: INFO: main: >>>>>> stage Data Ingestion Stage started <<<<<<]
+[2026-12-31 22:48:10,491: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2026-12-31 22:48:10,493: INFO: common: yaml file: params.yaml loaded successfully]
+[2026-12-31 22:48:10,494: ERROR: main: yaml file is empty]
+Traceback (most recent call last):
+  File "C:\Users\Ibrahim Khan\Desktop\CKD-Early-Warning-System\src\CNNClassifier\utils\common.py", line 23, in read_yaml
+    return ConfigBox(content)
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Ibrahim Khan\Documents\Project\Anaconda\envs\test\Lib\site-packages\box\box.py", line 247, in __init__
+    raise BoxValueError("Cannot extrapolate Box from string")
+box.exceptions.BoxValueError: Cannot extrapolate Box from string
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Ibrahim Khan\Desktop\CKD-Early-Warning-System\main.py", line 10, in <module>
+    obj.main()
+  File "C:\Users\Ibrahim Khan\Desktop\CKD-Early-Warning-System\src\CNNClassifier\pipeline\stage_01_data_ingestion.py", line 12, in main
+    config = ConfigurationManager()
+             ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Ibrahim Khan\Desktop\CKD-Early-Warning-System\src\CNNClassifier\config\configuration.py", line 14, in __init__
+    self.params = read_yaml(params_filepath)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Ibrahim Khan\Documents\Project\Anaconda\envs\test\Lib\site-packages\ensure\main.py", line 849, in __call__
+    return_val = self.f(*args, **kwargs)
+                 ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Ibrahim Khan\Desktop\CKD-Early-Warning-System\src\CNNClassifier\utils\common.py", line 25, in read_yaml
+    raise ValueError("yaml file is empty")
+ValueError: yaml file is empty
+[2026-12-31 22:49:18,166: INFO: main: >>>>>> stage Data Ingestion Stage started <<<<<<]
+[2026-12-31 22:49:18,169: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2026-12-31 22:49:18,171: INFO: common: yaml file: params.yaml loaded successfully]
+[2026-12-31 22:49:18,173: ERROR: main: "'ConfigBox' object has no attribute 'artifacts_root'"]
+Traceback (most recent call last):
+  File "C:\Users\Ibrahim Khan\Documents\Project\Anaconda\envs\test\Lib\site-packages\box\box.py", line 503, in __getitem__
+    return super().__getitem__(item)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'artifacts_root'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Ibrahim Khan\Documents\Project\Anaconda\envs\test\Lib\site-packages\box\box.py", line 536, in __getattr__
+    value = self.__getitem__(item, _ignore_default=True)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Ibrahim Khan\Documents\Project\Anaconda\envs\test\Lib\site-packages\box\box.py", line 524, in __getitem__
+    raise BoxKeyError(str(err)) from _exception_cause(err)
+box.exceptions.BoxKeyError: "'artifacts_root'"
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Ibrahim Khan\Documents\Project\Anaconda\envs\test\Lib\site-packages\box\box.py", line 538, in __getattr__
+    value = object.__getattribute__(self, item)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'ConfigBox' object has no attribute 'artifacts_root'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Ibrahim Khan\Documents\Project\Anaconda\envs\test\Lib\site-packages\box\config_box.py", line 28, in __getattr__
+    return super().__getattr__(item)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Ibrahim Khan\Documents\Project\Anaconda\envs\test\Lib\site-packages\box\box.py", line 552, in __getattr__
+    raise BoxKeyError(str(err)) from _exception_cause(err)
+box.exceptions.BoxKeyError: "'ConfigBox' object has no attribute 'artifacts_root'"
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Ibrahim Khan\Documents\Project\Anaconda\envs\test\Lib\site-packages\box\box.py", line 503, in __getitem__
+    return super().__getitem__(item)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'artifacts_root'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Ibrahim Khan\Documents\Project\Anaconda\envs\test\Lib\site-packages\box\box.py", line 536, in __getattr__
+    value = self.__getitem__(item, _ignore_default=True)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Ibrahim Khan\Documents\Project\Anaconda\envs\test\Lib\site-packages\box\box.py", line 524, in __getitem__
+    raise BoxKeyError(str(err)) from _exception_cause(err)
+box.exceptions.BoxKeyError: "'artifacts_root'"
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Ibrahim Khan\Documents\Project\Anaconda\envs\test\Lib\site-packages\box\box.py", line 538, in __getattr__
+    value = object.__getattribute__(self, item)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'ConfigBox' object has no attribute 'artifacts_root'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Ibrahim Khan\Desktop\CKD-Early-Warning-System\main.py", line 10, in <module>
+    obj.main()
+  File "C:\Users\Ibrahim Khan\Desktop\CKD-Early-Warning-System\src\CNNClassifier\pipeline\stage_01_data_ingestion.py", line 12, in main
+    config = ConfigurationManager()
+             ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Ibrahim Khan\Desktop\CKD-Early-Warning-System\src\CNNClassifier\config\configuration.py", line 16, in __init__
+    create_directories([self.config.artifacts_root])
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Ibrahim Khan\Documents\Project\Anaconda\envs\test\Lib\site-packages\box\config_box.py", line 30, in __getattr__
+    return super().__getattr__(item.lower())
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Ibrahim Khan\Documents\Project\Anaconda\envs\test\Lib\site-packages\box\box.py", line 552, in __getattr__
+    raise BoxKeyError(str(err)) from _exception_cause(err)
+box.exceptions.BoxKeyError: "'ConfigBox' object has no attribute 'artifacts_root'"
+[2026-12-31 22:49:29,920: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2026-12-31 22:49:29,927: INFO: common: yaml file: params.yaml loaded successfully]
+[2026-12-31 22:51:29,365: INFO: main: >>>>>> stage Data Ingestion Stage started <<<<<<]
+[2026-12-31 22:51:29,366: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2026-12-31 22:51:29,368: INFO: common: yaml file: params.yaml loaded successfully]
+[2026-12-31 22:51:29,368: ERROR: main: "'ConfigBox' object has no attribute 'artifacts_root'"]
+Traceback (most recent call last):
+  File "C:\Users\Ibrahim Khan\Documents\Project\Anaconda\envs\test\Lib\site-packages\box\box.py", line 503, in __getitem__
+    return super().__getitem__(item)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'artifacts_root'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Ibrahim Khan\Documents\Project\Anaconda\envs\test\Lib\site-packages\box\box.py", line 536, in __getattr__
+    value = self.__getitem__(item, _ignore_default=True)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Ibrahim Khan\Documents\Project\Anaconda\envs\test\Lib\site-packages\box\box.py", line 524, in __getitem__
+    raise BoxKeyError(str(err)) from _exception_cause(err)
+box.exceptions.BoxKeyError: "'artifacts_root'"
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Ibrahim Khan\Documents\Project\Anaconda\envs\test\Lib\site-packages\box\box.py", line 538, in __getattr__
+    value = object.__getattribute__(self, item)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'ConfigBox' object has no attribute 'artifacts_root'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Ibrahim Khan\Documents\Project\Anaconda\envs\test\Lib\site-packages\box\config_box.py", line 28, in __getattr__
+    return super().__getattr__(item)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Ibrahim Khan\Documents\Project\Anaconda\envs\test\Lib\site-packages\box\box.py", line 552, in __getattr__
+    raise BoxKeyError(str(err)) from _exception_cause(err)
+box.exceptions.BoxKeyError: "'ConfigBox' object has no attribute 'artifacts_root'"
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Ibrahim Khan\Documents\Project\Anaconda\envs\test\Lib\site-packages\box\box.py", line 503, in __getitem__
+    return super().__getitem__(item)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'artifacts_root'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Ibrahim Khan\Documents\Project\Anaconda\envs\test\Lib\site-packages\box\box.py", line 536, in __getattr__
+    value = self.__getitem__(item, _ignore_default=True)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Ibrahim Khan\Documents\Project\Anaconda\envs\test\Lib\site-packages\box\box.py", line 524, in __getitem__
+    raise BoxKeyError(str(err)) from _exception_cause(err)
+box.exceptions.BoxKeyError: "'artifacts_root'"
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Ibrahim Khan\Documents\Project\Anaconda\envs\test\Lib\site-packages\box\box.py", line 538, in __getattr__
+    value = object.__getattribute__(self, item)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'ConfigBox' object has no attribute 'artifacts_root'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Ibrahim Khan\Desktop\CKD-Early-Warning-System\main.py", line 10, in <module>
+    obj.main()
+  File "C:\Users\Ibrahim Khan\Desktop\CKD-Early-Warning-System\src\CNNClassifier\pipeline\stage_01_data_ingestion.py", line 12, in main
+    config = ConfigurationManager()
+             ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Ibrahim Khan\Desktop\CKD-Early-Warning-System\src\CNNClassifier\config\configuration.py", line 16, in __init__
+    create_directories([self.config.artifacts_root])
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Ibrahim Khan\Documents\Project\Anaconda\envs\test\Lib\site-packages\box\config_box.py", line 30, in __getattr__
+    return super().__getattr__(item.lower())
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Ibrahim Khan\Documents\Project\Anaconda\envs\test\Lib\site-packages\box\box.py", line 552, in __getattr__
+    raise BoxKeyError(str(err)) from _exception_cause(err)
+box.exceptions.BoxKeyError: "'ConfigBox' object has no attribute 'artifacts_root'"
+[2026-12-31 22:51:58,733: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2026-12-31 22:51:58,737: INFO: common: yaml file: params.yaml loaded successfully]
+[2026-12-31 22:54:04,101: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2026-12-31 22:54:04,106: INFO: common: yaml file: params.yaml loaded successfully]
+[2026-12-31 22:56:52,430: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2026-12-31 22:56:52,438: INFO: common: yaml file: params.yaml loaded successfully]
+[2026-12-31 22:56:52,442: INFO: common: created directory at: artifacts]
+[2026-12-31 22:56:52,445: INFO: common: created directory at: artifacts/data_ingestion]
+[2026-12-31 22:56:52,449: INFO: 2358639175: Verified local dataset inside artifacts at: artifacts\data_ingestion\CT-KIDNEY-DATASET-Normal-Cyst-Tumor-Stone]
+[2026-12-31 22:57:09,292: INFO: main: >>>>>> stage Data Ingestion Stage started <<<<<<]
+[2026-12-31 22:57:09,294: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2026-12-31 22:57:09,296: INFO: common: yaml file: params.yaml loaded successfully]
+[2026-12-31 22:57:09,297: INFO: common: created directory at: artifacts]
+[2026-12-31 22:57:09,298: INFO: common: created directory at: artifacts/data_ingestion]
+[2026-12-31 22:57:09,299: INFO: data_ingestion: Verified local dataset inside artifacts at: artifacts\data_ingestion\CT-KIDNEY-DATASET-Normal-Cyst-Tumor-Stone]
+[2026-12-31 22:57:09,299: INFO: main: >>>>>> stage Data Ingestion Stage completed <<<<<<
+
+x==========x]
+[2026-12-31 23:56:04,255: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2026-12-31 23:56:04,275: INFO: common: yaml file: params.yaml loaded successfully]
+[2026-12-31 23:56:04,278: INFO: common: created directory at: artifacts]
+[2026-12-31 23:56:04,280: INFO: common: created directory at: artifacts/prepare_base_model]
+[2027-01-01 15:11:27,582: INFO: main: >>>>>> stage Data Ingestion Stage started <<<<<<]
+[2027-01-01 15:11:27,601: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2027-01-01 15:11:27,628: INFO: common: yaml file: params.yaml loaded successfully]
+[2027-01-01 15:11:27,633: INFO: common: created directory at: artifacts]
+[2027-01-01 15:11:27,636: INFO: common: created directory at: artifacts/data_ingestion]
+[2027-01-01 15:11:27,640: INFO: data_ingestion: Verified local dataset inside artifacts at: artifacts\data_ingestion\CT-KIDNEY-DATASET-Normal-Cyst-Tumor-Stone]
+[2027-01-01 15:11:27,641: INFO: main: >>>>>> stage Data Ingestion Stage completed <<<<<<
+
+x==========x]
+[2027-01-01 16:49:23,481: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2027-01-01 16:49:23,489: INFO: common: yaml file: params.yaml loaded successfully]
+[2027-01-01 16:49:23,492: INFO: common: created directory at: artifacts]
+[2027-01-01 16:49:23,496: INFO: common: created directory at: artifacts\training]
+[2027-01-01 16:50:04,642: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2027-01-01 16:50:04,646: INFO: common: yaml file: params.yaml loaded successfully]
+[2027-01-01 16:50:04,649: INFO: common: created directory at: artifacts]
+[2027-01-01 16:50:04,652: INFO: common: created directory at: artifacts\training]
+[2027-01-01 16:52:21,502: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2027-01-01 16:52:21,511: INFO: common: yaml file: params.yaml loaded successfully]
+[2027-01-01 16:52:21,515: INFO: common: created directory at: artifacts]
+[2027-01-01 16:52:21,519: INFO: common: created directory at: artifacts\training]
+[2027-01-01 17:00:20,208: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2027-01-01 17:00:20,215: INFO: common: yaml file: params.yaml loaded successfully]
+[2027-01-01 17:00:20,220: INFO: common: created directory at: artifacts]
+[2027-01-01 17:00:20,225: INFO: common: created directory at: artifacts\training]
+[2027-01-01 17:02:01,102: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2027-01-01 17:02:01,106: INFO: common: yaml file: params.yaml loaded successfully]
+[2027-01-01 17:02:01,109: INFO: common: created directory at: artifacts]
+[2027-01-01 17:02:01,112: INFO: common: created directory at: artifacts\training]
+[2027-01-01 17:02:46,127: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2027-01-01 17:02:46,135: INFO: common: yaml file: params.yaml loaded successfully]
+[2027-01-01 17:02:46,139: INFO: common: created directory at: artifacts]
+[2027-01-01 17:02:46,143: INFO: common: created directory at: artifacts\training]
+[2027-01-01 19:01:16,606: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2027-01-01 19:01:16,615: INFO: common: yaml file: params.yaml loaded successfully]
+[2027-01-01 19:01:16,620: INFO: common: created directory at: artifacts]
+[2027-01-01 19:01:16,623: INFO: common: created directory at: artifacts\training]
+[2027-01-01 19:01:25,713: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2027-01-01 19:01:25,721: INFO: common: yaml file: params.yaml loaded successfully]
+[2027-01-01 19:01:25,726: INFO: common: created directory at: artifacts]
+[2027-01-01 19:01:25,729: INFO: common: created directory at: artifacts\training]
+[2027-01-01 19:08:03,336: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2027-01-01 19:08:03,341: INFO: common: yaml file: params.yaml loaded successfully]
+[2027-01-01 19:08:03,343: INFO: common: created directory at: artifacts]
+[2027-01-01 19:08:03,345: INFO: common: created directory at: artifacts/data_ingestion]
+[2027-01-01 19:08:03,347: INFO: 2358639175: Verified local dataset inside artifacts at: artifacts\data_ingestion\CT-KIDNEY-DATASET-Normal-Cyst-Tumor-Stone]
+[2027-01-01 19:14:40,157: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2027-01-01 19:14:40,163: INFO: common: yaml file: params.yaml loaded successfully]
+[2027-01-01 19:14:40,168: INFO: common: created directory at: artifacts]
+[2027-01-01 19:14:40,170: INFO: common: created directory at: artifacts/prepare_base_model]
+[2027-01-01 19:25:12,842: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2027-01-01 19:25:12,850: INFO: common: yaml file: params.yaml loaded successfully]
+[2027-01-01 19:25:12,854: INFO: common: created directory at: artifacts]
+[2027-01-01 19:25:12,859: INFO: common: created directory at: artifacts\training]
+[2027-01-01 19:42:43,597: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2027-01-01 19:42:43,608: INFO: common: yaml file: params.yaml loaded successfully]
+[2027-01-01 19:42:43,610: INFO: common: created directory at: artifacts]
+[2027-01-01 19:42:43,616: INFO: common: created directory at: artifacts\training]
+[2027-01-01 19:52:09,671: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2027-01-01 19:52:09,679: INFO: common: yaml file: params.yaml loaded successfully]
+[2027-01-01 19:52:09,681: INFO: common: created directory at: artifacts]
+[2027-01-01 19:52:09,684: INFO: common: created directory at: artifacts\training]
+[2027-01-01 19:53:46,607: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2027-01-01 19:53:46,615: INFO: common: yaml file: params.yaml loaded successfully]
+[2027-01-01 19:53:46,619: INFO: common: created directory at: artifacts]
+[2027-01-01 19:53:46,624: INFO: common: created directory at: artifacts\training]
+[2027-01-02 14:13:21,757: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2027-01-02 14:13:21,779: INFO: common: yaml file: params.yaml loaded successfully]
+[2027-01-02 14:13:21,783: INFO: common: created directory at: artifacts]
+[2027-01-02 14:13:21,786: INFO: common: created directory at: artifacts\training]
+[2027-01-02 14:57:15,388: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2027-01-02 14:57:15,411: INFO: common: yaml file: params.yaml loaded successfully]
+[2027-01-02 14:57:15,417: INFO: common: created directory at: artifacts]
+[2027-01-02 14:57:15,421: INFO: common: created directory at: artifacts\training]
+[2027-01-02 15:52:45,954: INFO: main: >>>>>> stage Data Ingestion Stage started <<<<<<]
+[2027-01-02 15:52:45,968: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2027-01-02 15:52:46,001: INFO: common: yaml file: params.yaml loaded successfully]
+[2027-01-02 15:52:46,002: INFO: common: created directory at: artifacts]
+[2027-01-02 15:52:46,004: INFO: common: created directory at: artifacts/data_ingestion]
+[2027-01-02 15:52:46,005: INFO: data_ingestion: Verified local dataset inside artifacts at: artifacts\data_ingestion\CT-KIDNEY-DATASET-Normal-Cyst-Tumor-Stone]
+[2027-01-02 15:52:46,005: INFO: main: >>>>>> stage Data Ingestion Stage completed <<<<<<
+
+x==========x]
+[2027-01-02 15:52:46,005: INFO: main: *******************]
+[2027-01-02 15:52:46,006: INFO: main: >>>>>> stage Prepare base model started <<<<<<]
+[2027-01-02 15:52:46,009: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2027-01-02 15:52:46,014: INFO: common: yaml file: params.yaml loaded successfully]
+[2027-01-02 15:52:46,016: INFO: common: created directory at: artifacts]
+[2027-01-02 15:52:46,017: INFO: common: created directory at: artifacts/prepare_base_model]
+[2027-01-02 15:52:48,579: INFO: main: >>>>>> stage Prepare base model completed <<<<<<
+
+x==========x]
+[2027-01-02 15:52:48,580: INFO: main: *******************]
+[2027-01-02 15:52:48,580: INFO: main: >>>>>> stage  Training started <<<<<<]
+[2027-01-02 15:52:48,580: INFO: main: >>>>>> stage  Training  completed <<<<<<
+
+x==========x]
+[2027-01-02 15:53:55,529: INFO: main: >>>>>> stage Data Ingestion Stage started <<<<<<]
+[2027-01-02 15:53:55,531: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2027-01-02 15:53:55,532: INFO: common: yaml file: params.yaml loaded successfully]
+[2027-01-02 15:53:55,533: INFO: common: created directory at: artifacts]
+[2027-01-02 15:53:55,533: INFO: common: created directory at: artifacts/data_ingestion]
+[2027-01-02 15:53:55,534: INFO: data_ingestion: Verified local dataset inside artifacts at: artifacts\data_ingestion\CT-KIDNEY-DATASET-Normal-Cyst-Tumor-Stone]
+[2027-01-02 15:53:55,534: INFO: main: >>>>>> stage Data Ingestion Stage completed <<<<<<
+
+x==========x]
+[2027-01-02 15:53:55,534: INFO: main: *******************]
+[2027-01-02 15:53:55,534: INFO: main: >>>>>> stage Prepare base model started <<<<<<]
+[2027-01-02 15:53:55,536: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2027-01-02 15:53:55,541: INFO: common: yaml file: params.yaml loaded successfully]
+[2027-01-02 15:53:55,545: INFO: common: created directory at: artifacts]
+[2027-01-02 15:53:55,546: INFO: common: created directory at: artifacts/prepare_base_model]
+[2027-01-02 15:53:57,288: INFO: main: >>>>>> stage Prepare base model completed <<<<<<
+
+x==========x]
+[2027-01-02 15:53:57,289: INFO: main: *******************]
+[2027-01-02 15:53:57,289: INFO: main: >>>>>> stage  Training started <<<<<<]
+[2027-01-02 15:53:57,290: INFO: main: >>>>>> stage  Training  completed <<<<<<
+
+x==========x]
+[2027-01-02 15:55:23,194: INFO: main: >>>>>> stage Data Ingestion Stage started <<<<<<]
+[2027-01-02 15:55:23,200: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2027-01-02 15:55:23,203: INFO: common: yaml file: params.yaml loaded successfully]
+[2027-01-02 15:55:23,204: INFO: common: created directory at: artifacts]
+[2027-01-02 15:55:23,206: INFO: common: created directory at: artifacts/data_ingestion]
+[2027-01-02 15:55:23,207: INFO: data_ingestion: Verified local dataset inside artifacts at: artifacts\data_ingestion\CT-KIDNEY-DATASET-Normal-Cyst-Tumor-Stone]
+[2027-01-02 15:55:23,207: INFO: main: >>>>>> stage Data Ingestion Stage completed <<<<<<
+
+x==========x]
+[2027-01-02 15:55:23,207: INFO: main: *******************]
+[2027-01-02 15:55:23,208: INFO: main: >>>>>> stage Prepare base model started <<<<<<]
+[2027-01-02 15:55:23,214: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2027-01-02 15:55:23,217: INFO: common: yaml file: params.yaml loaded successfully]
+[2027-01-02 15:55:23,219: INFO: common: created directory at: artifacts]
+[2027-01-02 15:55:23,221: INFO: common: created directory at: artifacts/prepare_base_model]
+[2027-01-02 15:55:27,152: INFO: main: >>>>>> stage Prepare base model completed <<<<<<
+
+x==========x]
+[2027-01-02 15:55:27,153: INFO: main: *******************]
+[2027-01-02 15:55:27,153: INFO: main: >>>>>> stage  Training started <<<<<<]
+[2027-01-02 15:55:27,157: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2027-01-02 15:55:27,162: INFO: common: yaml file: params.yaml loaded successfully]
+[2027-01-02 15:55:27,164: INFO: common: created directory at: artifacts]
+[2027-01-02 15:55:27,165: INFO: common: created directory at: artifacts\training]
+[2027-01-02 15:55:29,399: ERROR: main: [WinError 3] The system cannot find the path specified: 'artifacts\\data_ingestion\\kidney-ct-scan-image']
+Traceback (most recent call last):
+  File "C:\Users\Ibrahim Khan\Desktop\CKD-Early-Warning-System\main.py", line 35, in <module>
+    obj.main()
+  File "C:\Users\Ibrahim Khan\Desktop\CKD-Early-Warning-System\src\CNNClassifier\pipeline\stage_03_model_training.py", line 16, in main
+    training.train_valid_generator()
+  File "C:\Users\Ibrahim Khan\Desktop\CKD-Early-Warning-System\src\CNNClassifier\components\model_training.py", line 64, in train_valid_generator
+    full_train_dataset = datasets.ImageFolder(
+                         ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Ibrahim Khan\Documents\Project\Anaconda\envs\test\Lib\site-packages\torchvision\datasets\folder.py", line 328, in __init__
+    super().__init__(
+  File "C:\Users\Ibrahim Khan\Documents\Project\Anaconda\envs\test\Lib\site-packages\torchvision\datasets\folder.py", line 149, in __init__
+    classes, class_to_idx = self.find_classes(self.root)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Ibrahim Khan\Documents\Project\Anaconda\envs\test\Lib\site-packages\torchvision\datasets\folder.py", line 234, in find_classes
+    return find_classes(directory)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Ibrahim Khan\Documents\Project\Anaconda\envs\test\Lib\site-packages\torchvision\datasets\folder.py", line 41, in find_classes
+    classes = sorted(entry.name for entry in os.scandir(directory) if entry.is_dir())
+                                             ^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [WinError 3] The system cannot find the path specified: 'artifacts\\data_ingestion\\kidney-ct-scan-image'
+[2027-01-02 16:02:28,093: INFO: main: >>>>>> stage Data Ingestion Stage started <<<<<<]
+[2027-01-02 16:02:28,097: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2027-01-02 16:02:28,103: INFO: common: yaml file: params.yaml loaded successfully]
+[2027-01-02 16:02:28,105: INFO: common: created directory at: artifacts]
+[2027-01-02 16:02:28,108: INFO: common: created directory at: artifacts/data_ingestion]
+[2027-01-02 16:02:28,109: INFO: data_ingestion: Verified local dataset inside artifacts at: artifacts\data_ingestion\CT-KIDNEY-DATASET-Normal-Cyst-Tumor-Stone]
+[2027-01-02 16:02:28,109: INFO: main: >>>>>> stage Data Ingestion Stage completed <<<<<<
+
+x==========x]
+[2027-01-02 16:02:28,110: INFO: main: *******************]
+[2027-01-02 16:02:28,110: INFO: main: >>>>>> stage Prepare base model started <<<<<<]
+[2027-01-02 16:02:28,116: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2027-01-02 16:02:28,122: INFO: common: yaml file: params.yaml loaded successfully]
+[2027-01-02 16:02:28,124: INFO: common: created directory at: artifacts]
+[2027-01-02 16:02:28,128: INFO: common: created directory at: artifacts/prepare_base_model]
+[2027-01-02 16:02:31,992: INFO: main: >>>>>> stage Prepare base model completed <<<<<<
+
+x==========x]
+[2027-01-02 16:02:31,993: INFO: main: *******************]
+[2027-01-02 16:02:31,993: INFO: main: >>>>>> stage  Training started <<<<<<]
+[2027-01-02 16:02:31,997: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2027-01-02 16:02:32,001: INFO: common: yaml file: params.yaml loaded successfully]
+[2027-01-02 16:02:32,003: INFO: common: created directory at: artifacts]
+[2027-01-02 16:02:32,005: INFO: common: created directory at: artifacts\training]
+[2027-01-02 16:02:53,040: INFO: main: >>>>>> stage Data Ingestion Stage started <<<<<<]
+[2027-01-02 16:02:53,043: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2027-01-02 16:02:53,047: INFO: common: yaml file: params.yaml loaded successfully]
+[2027-01-02 16:02:53,048: INFO: common: created directory at: artifacts]
+[2027-01-02 16:02:53,049: INFO: common: created directory at: artifacts/data_ingestion]
+[2027-01-02 16:02:53,050: INFO: data_ingestion: Verified local dataset inside artifacts at: artifacts\data_ingestion\CT-KIDNEY-DATASET-Normal-Cyst-Tumor-Stone]
+[2027-01-02 16:02:53,051: INFO: main: >>>>>> stage Data Ingestion Stage completed <<<<<<
+
+x==========x]
+[2027-01-02 16:02:53,051: INFO: main: *******************]
+[2027-01-02 16:02:53,053: INFO: main: >>>>>> stage Prepare base model started <<<<<<]
+[2027-01-02 16:02:53,058: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2027-01-02 16:02:53,065: INFO: common: yaml file: params.yaml loaded successfully]
+[2027-01-02 16:02:53,068: INFO: common: created directory at: artifacts]
+[2027-01-02 16:02:53,071: INFO: common: created directory at: artifacts/prepare_base_model]
+[2027-01-02 16:02:55,331: INFO: main: >>>>>> stage Prepare base model completed <<<<<<
+
+x==========x]
+[2027-01-02 16:02:55,332: INFO: main: *******************]
+[2027-01-02 16:02:55,332: INFO: main: >>>>>> stage  Training started <<<<<<]
+[2027-01-02 16:02:55,334: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2027-01-02 16:02:55,336: INFO: common: yaml file: params.yaml loaded successfully]
+[2027-01-02 16:02:55,338: INFO: common: created directory at: artifacts]
+[2027-01-02 16:02:55,338: INFO: common: created directory at: artifacts\training]
+[2027-01-02 16:02:55,847: ERROR: main: 
+        An attempt has been made to start a new process before the
+        current process has finished its bootstrapping phase.
+
+        This probably means that you are not using fork to start your
+        child processes and you have forgotten to use the proper idiom
+        in the main module:
+
+            if __name__ == '__main__':
+                freeze_support()
+                ...
+
+        The "freeze_support()" line can be omitted if the program
+        is not going to be frozen to produce an executable.
+
+        To fix this issue, refer to the "Safe importing of main module"
+        section in https://docs.python.org/3/library/multiprocessing.html
+        ]
+Traceback (most recent call last):
+  File "C:\Users\Ibrahim Khan\Desktop\CKD-Early-Warning-System\main.py", line 35, in <module>
+    obj.main()
+  File "C:\Users\Ibrahim Khan\Desktop\CKD-Early-Warning-System\src\CNNClassifier\pipeline\stage_03_model_training.py", line 17, in main
+    training.train()
+  File "C:\Users\Ibrahim Khan\Desktop\CKD-Early-Warning-System\src\CNNClassifier\components\model_training.py", line 121, in train
+    for images, labels in self.train_generator:
+  File "C:\Users\Ibrahim Khan\Documents\Project\Anaconda\envs\test\Lib\site-packages\torch\utils\data\dataloader.py", line 500, in __iter__
+    self._iterator = self._get_iterator()
+                     ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Ibrahim Khan\Documents\Project\Anaconda\envs\test\Lib\site-packages\torch\utils\data\dataloader.py", line 438, in _get_iterator
+    return _MultiProcessingDataLoaderIter(self)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Ibrahim Khan\Documents\Project\Anaconda\envs\test\Lib\site-packages\torch\utils\data\dataloader.py", line 1178, in __init__
+    w.start()
+  File "C:\Users\Ibrahim Khan\Documents\Project\Anaconda\envs\test\Lib\multiprocessing\process.py", line 121, in start
+    self._popen = self._Popen(self)
+                  ^^^^^^^^^^^^^^^^^
+  File "C:\Users\Ibrahim Khan\Documents\Project\Anaconda\envs\test\Lib\multiprocessing\context.py", line 224, in _Popen
+    return _default_context.get_context().Process._Popen(process_obj)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Ibrahim Khan\Documents\Project\Anaconda\envs\test\Lib\multiprocessing\context.py", line 336, in _Popen
+    return Popen(process_obj)
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Ibrahim Khan\Documents\Project\Anaconda\envs\test\Lib\multiprocessing\popen_spawn_win32.py", line 46, in __init__
+    prep_data = spawn.get_preparation_data(process_obj._name)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Ibrahim Khan\Documents\Project\Anaconda\envs\test\Lib\multiprocessing\spawn.py", line 164, in get_preparation_data
+    _check_not_importing_main()
+  File "C:\Users\Ibrahim Khan\Documents\Project\Anaconda\envs\test\Lib\multiprocessing\spawn.py", line 140, in _check_not_importing_main
+    raise RuntimeError('''
+RuntimeError: 
+        An attempt has been made to start a new process before the
+        current process has finished its bootstrapping phase.
+
+        This probably means that you are not using fork to start your
+        child processes and you have forgotten to use the proper idiom
+        in the main module:
+
+            if __name__ == '__main__':
+                freeze_support()
+                ...
+
+        The "freeze_support()" line can be omitted if the program
+        is not going to be frozen to produce an executable.
+
+        To fix this issue, refer to the "Safe importing of main module"
+        section in https://docs.python.org/3/library/multiprocessing.html
+        
+[2027-01-02 16:05:59,600: INFO: main: >>>>>> stage Data Ingestion Stage started <<<<<<]
+[2027-01-02 16:05:59,603: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2027-01-02 16:05:59,605: INFO: common: yaml file: params.yaml loaded successfully]
+[2027-01-02 16:05:59,607: INFO: common: created directory at: artifacts]
+[2027-01-02 16:05:59,608: INFO: common: created directory at: artifacts/data_ingestion]
+[2027-01-02 16:05:59,609: INFO: data_ingestion: Verified local dataset inside artifacts at: artifacts\data_ingestion\CT-KIDNEY-DATASET-Normal-Cyst-Tumor-Stone]
+[2027-01-02 16:05:59,609: INFO: main: >>>>>> stage Data Ingestion Stage completed <<<<<<
+
+x==========x]
+[2027-01-02 16:05:59,610: INFO: main: *******************]
+[2027-01-02 16:05:59,610: INFO: main: >>>>>> stage Prepare base model started <<<<<<]
+[2027-01-02 16:05:59,613: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2027-01-02 16:05:59,616: INFO: common: yaml file: params.yaml loaded successfully]
+[2027-01-02 16:05:59,618: INFO: common: created directory at: artifacts]
+[2027-01-02 16:05:59,618: INFO: common: created directory at: artifacts/prepare_base_model]
+[2027-01-02 16:06:01,643: INFO: main: >>>>>> stage Prepare base model completed <<<<<<
+
+x==========x]
+[2027-01-02 16:06:01,644: INFO: main: *******************]
+[2027-01-02 16:06:01,645: INFO: main: >>>>>> stage Training started <<<<<<]
+[2027-01-02 16:06:01,647: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2027-01-02 16:06:01,650: INFO: common: yaml file: params.yaml loaded successfully]
+[2027-01-02 16:06:01,651: INFO: common: created directory at: artifacts]
+[2027-01-02 16:06:01,654: INFO: common: created directory at: artifacts\training]
+[2027-01-02 16:08:37,236: INFO: main: >>>>>> stage Training completed <<<<<<
+
+x==========x]
